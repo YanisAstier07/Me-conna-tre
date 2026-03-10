@@ -33,12 +33,6 @@ Passionné par les infrastructures réseaux et la cybersécurité, je me spécia
 
 ---
 
-### 📊 Statistiques de contribution
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=YanisAstier07&show_icons=true&theme=radical&hide_border=true" alt="Stats de Yanis" />
-</p>
-
----
 
 > "Dans le réseau, si ça marche, c'est que quelqu'un a bien configuré son masque de sous-réseau."
 
